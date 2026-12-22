@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  HF_NAMESPACE: e8markets
+  HF_NAMESPACE: e8marketsdiscount
   FIRM_SLUG: e8-markets
   DEALSTORE_ID: 28
   FIRM_NAME: E8 Markets
