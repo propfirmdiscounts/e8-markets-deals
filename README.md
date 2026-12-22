@@ -1,6 +1,6 @@
 # E8 Markets Discount Code, Deals History & Dataset
 
-As of December 2026, the verified E8 Markets discount code is PFDC — 53% OFF, which can be applied on the checkout page anytime. The newest is "Up to 53% Off Christmas Prices (code PFDC)".
+As of December 2026, the verified E8 Markets discount code is PFDC — 53% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Drops 5,000 Free Challenges (code PFDC)".
 
 > E8 Markets is the training ground where serious traders sharpen their edge, prove discipline, and cash results. We run live‑fidelity market feeds across FX, Futures, and Crypto inside a pro cockpit that measures what matters—your process. When your data shows repeatable skill, you withdraw on fast rails. No noise. No drama. Just proof → payout.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified E8 Markets discount code is PFDC — 53% OFF, 
 - Code: PFDC
 - Discount: 53% off (what the code takes off the firm's newest deal; it applies to every E8 Markets deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-19
+- Last deal published: 2026-12-22
 - Trustpilot: [3.9/5 (3309 reviews)](https://www.trustpilot.com/review/e8markets.com)
 - GitHub repository: [E8 Markets Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/e8-markets-deals)
 - Activate: [Activate E8 Markets Discount Code](https://propfirmdiscount.com/go/e8funding)
@@ -17,15 +17,15 @@ As of December 2026, the verified E8 Markets discount code is PFDC — 53% OFF, 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [E8 Markets API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest E8 Markets deal: Up to 53% Off Christmas Prices (code PFDC)
+## Latest E8 Markets deal: Christmas Drops 5,000 Free Challenges (code PFDC)
 
-- Published: 2026-12-19
+- Published: 2026-12-22
 - Offer ends: 2026-12-31
-- Offer: 53% off
+- Offer: 5,000 Free Challenges
 - Event: Christmas
-- Scope: Perpetual One And Pro, Forex One And Pro And E8 Classic Accounts
+- Scope: Eligible Verified E8X Accounts, Christmas Drops
 - Code: PFDC
-- Deal page: [E8 Markets Deal Page](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/)
+- Deal page: [E8 Markets Deal Page](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/)
 
 ## E8 Markets Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current E8 Markets deal?**
 
-**Up to 53% Off Christmas Prices (code PFDC)** — published 2026-12-19. Offer ends: 2026-12-31. The offer is 53% off.
+**Christmas Drops 5,000 Free Challenges (code PFDC)** — published 2026-12-22. Offer ends: 2026-12-31. The offer is 5,000 Free Challenges.
 
 ---
 
 ## E8 Markets Deals History
 
-Total deals tracked: **22**
+Total deals tracked: **23**
 
-### 2026 (18 deals)
+### 2026 (19 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-22 | E8 Markets: Christmas Drops 5,000 Free Challenges (code PFDC) | 5,000 Free Challenges | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/) |
 | 2026-12-19 | E8 Markets: Up to 53% Off Christmas Prices (code PFDC) | 53% off | 2026-12-31 | Christmas | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-prices-up-to-53-off/) |
 | 2026-12-03 | E8 Markets: Black Friday Sale Extended With Up To 53% Off (code PFDC) | 53% off | 2026-12-10 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-sale-extended-challenges/) |
 | 2026-11-26 | E8 Markets: Black Friday Sale: 50% Off Perpetual Futures (code PFDC) | 50% off | 2026-12-02 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/e8-markets/e8-markets-black-friday-50-off-perpetual-futures/) |

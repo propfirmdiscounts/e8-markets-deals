@@ -1,5 +1,27 @@
 [
   {
+    "deal_id": 14022,
+    "title": "Christmas Drops 5,000 Free Challenges (code PFDC)",
+    "offer_type": "deal",
+    "discount_value": "5,000 Free Challenges",
+    "scope": [
+      "Eligible Verified E8X Accounts, Christmas Drops"
+    ],
+    "date_published": "2026-12-22",
+    "date_exp": "2026-12-31",
+    "event": "Christmas",
+    "last_verified": "2026-12-22",
+    "post_url": "https://propfirmdiscount.com/deals/e8-markets/e8-markets-christmas-drops-5000-free-challenges/",
+    "prop_firm": "E8 Markets",
+    "prop_firm_slug": "e8-markets",
+    "standing_code": "PFDC",
+    "standing_discount": "53%",
+    "activation_link": "https://propfirmdiscount.com/go/e8funding",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/e8-markets/",
+    "code": "PFDC",
+    "code_state": "standing"
+  },
+  {
     "deal_id": 13920,
     "title": "Up to 53% Off Christmas Prices (code PFDC)",
     "offer_type": "coupon",
