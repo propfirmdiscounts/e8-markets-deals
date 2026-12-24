@@ -10,7 +10,7 @@ As of December 2026, the verified E8 Markets discount code is PFDC — 53% OFF, 
 - Discount: 53% off (what the code takes off the firm's newest deal; it applies to every E8 Markets deal, whatever form that deal is stated in)
 - Valid: Standing code — no published expiry date
 - Last deal published: 2026-12-22
-- Trustpilot: [3.9/5 (3309 reviews)](https://www.trustpilot.com/review/e8markets.com)
+- Trustpilot: [3.9/5 (3311 reviews)](https://www.trustpilot.com/review/e8markets.com)
 - GitHub repository: [E8 Markets Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/e8-markets-deals)
 - Activate: [Activate E8 Markets Discount Code](https://propfirmdiscount.com/go/e8funding)
 - Firm page: [E8 Markets Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/e8-markets/)
